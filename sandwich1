@@ -1,0 +1,187 @@
+export default function SandwichBusinessWebsite() {
+  const menuItems = [
+    {
+      name: "Classic Chicken Sandwich",
+      description: "Grilled chicken, crisp lettuce, tomato, and house sauce on a toasted bun.",
+      price: "$8.50",
+    },
+    {
+      name: "Beef Delight",
+      description: "Juicy seasoned beef, melted cheese, caramelized onions, and spicy mayo.",
+      price: "$9.50",
+    },
+    {
+      name: "Veggie Crunch",
+      description: "Fresh cucumber, avocado, lettuce, tomato, and herb dressing on artisan bread.",
+      price: "$7.50",
+    },
+    {
+      name: "Club Special",
+      description: "Turkey, beef strips, cheese, lettuce, and signature sandwich spread.",
+      price: "$10.00",
+    },
+  ];
+
+  const features = [
+    "Fresh ingredients prepared daily",
+    "Fast pickup and delivery options",
+    "Custom sandwich orders available",
+    "Perfect for lunch, meetings, and events",
+  ];
+
+  return (
+    <div className="min-h-screen bg-amber-50 text-stone-900">
+      <header className="bg-gradient-to-r from-amber-700 via-orange-600 to-red-500 text-white">
+        <div className="mx-auto max-w-6xl px-6 py-6 flex items-center justify-between">
+          <div>
+            <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Stack & Bite</h1>
+            <p className="text-sm md:text-base text-orange-100">Fresh sandwiches made with love</p>
+          </div>
+          <nav className="hidden md:flex gap-6 text-sm font-medium">
+            <a href="#menu" className="hover:text-yellow-200">Menu</a>
+            <a href="#about" className="hover:text-yellow-200">About</a>
+            <a href="#contact" className="hover:text-yellow-200">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <section className="mx-auto max-w-6xl px-6 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <span className="inline-block rounded-full bg-orange-100 px-4 py-1 text-sm font-semibold text-orange-700 mb-4">
+            Delicious • Fresh • Fast
+          </span>
+          <h2 className="text-4xl md:text-6xl font-extrabold leading-tight mb-5">
+            Sandwiches your customers will keep coming back for.
+          </h2>
+          <p className="text-lg text-stone-700 mb-8 leading-8">
+            Serve up flavor with freshly made sandwiches, premium fillings, and quick service your customers can trust.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a
+              href="#menu"
+              className="rounded-2xl bg-orange-600 px-6 py-3 text-white font-semibold shadow-lg hover:bg-orange-700 transition"
+            >
+              View Menu
+            </a>
+            <a
+              href="#contact"
+              className="rounded-2xl border border-stone-300 bg-white px-6 py-3 font-semibold hover:bg-stone-100 transition"
+            >
+              Order Now
+            </a>
+          </div>
+        </div>
+
+        <div className="relative">
+          <div className="rounded-[2rem] bg-white p-4 shadow-2xl border border-orange-100">
+            <img
+              src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1200&q=80"
+              alt="Fresh gourmet sandwich"
+              className="h-[420px] w-full rounded-[1.5rem] object-cover"
+            />
+          </div>
+          <div className="absolute -bottom-6 -left-4 rounded-2xl bg-white px-5 py-4 shadow-lg border border-orange-100">
+            <p className="text-sm text-stone-500">Customer favorite</p>
+            <p className="text-lg font-bold">Club Special</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="bg-white border-y border-orange-100">
+        <div className="mx-auto max-w-6xl px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h3 className="text-3xl font-bold mb-4">Why customers choose us</h3>
+            <p className="text-stone-700 leading-8 mb-6">
+              We focus on taste, freshness, and consistency. Whether it is a quick lunch, catering order, or family meal, every sandwich is made to satisfy.
+            </p>
+            <div className="grid gap-3">
+              {features.map((feature) => (
+                <div key={feature} className="flex items-start gap-3 rounded-xl bg-amber-50 p-4">
+                  <div className="mt-1 h-3 w-3 rounded-full bg-orange-500" />
+                  <p className="text-stone-800">{feature}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-3xl bg-orange-100 p-6">
+              <p className="text-4xl font-extrabold">100%</p>
+              <p className="mt-2 text-stone-700">Freshly prepared daily</p>
+            </div>
+            <div className="rounded-3xl bg-amber-100 p-6">
+              <p className="text-4xl font-extrabold">Fast</p>
+              <p className="mt-2 text-stone-700">Quick service for busy days</p>
+            </div>
+            <div className="rounded-3xl bg-red-100 p-6 col-span-2">
+              <p className="text-2xl font-bold">Catering Available</p>
+              <p className="mt-2 text-stone-700">Perfect sandwich platters for offices, schools, and events.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" className="mx-auto max-w-6xl px-6 py-16">
+        <div className="text-center mb-12">
+          <h3 className="text-3xl md:text-4xl font-bold mb-4">Our Signature Menu</h3>
+          <p className="text-stone-700 max-w-2xl mx-auto">
+            A simple, tasty menu your customers can order from quickly.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-6">
+          {menuItems.map((item) => (
+            <div
+              key={item.name}
+              className="rounded-3xl bg-white p-6 shadow-md border border-orange-100 hover:shadow-xl transition"
+            >
+              <div className="flex items-start justify-between gap-4">
+                <div>
+                  <h4 className="text-xl font-bold mb-2">{item.name}</h4>
+                  <p className="text-stone-700 leading-7">{item.description}</p>
+                </div>
+                <span className="shrink-0 rounded-full bg-orange-600 px-4 py-2 text-white font-semibold">
+                  {item.price}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-gradient-to-r from-stone-900 to-stone-700 text-white">
+        <div className="mx-auto max-w-6xl px-6 py-16 text-center">
+          <h3 className="text-3xl md:text-4xl font-bold mb-4">Ready to satisfy every craving?</h3>
+          <p className="text-stone-200 max-w-2xl mx-auto mb-8 leading-8">
+            Let your customers order fresh sandwiches for lunch, meetings, and special events.
+          </p>
+          <a
+            href="#contact"
+            className="inline-block rounded-2xl bg-orange-500 px-8 py-4 text-lg font-semibold text-white shadow-lg hover:bg-orange-600 transition"
+          >
+            Contact Us Today
+          </a>
+        </div>
+      </section>
+
+      <footer id="contact" className="bg-white">
+        <div className="mx-auto max-w-6xl px-6 py-14 grid md:grid-cols-2 gap-10">
+          <div>
+            <h4 className="text-2xl font-bold mb-4">Stack & Bite</h4>
+            <p className="text-stone-700 leading-8 max-w-lg">
+              Your neighborhood sandwich spot serving fresh flavors every day. Replace this section with your real business address, phone number, and opening hours.
+            </p>
+          </div>
+          <div className="rounded-3xl bg-amber-50 p-6 border border-orange-100">
+            <h5 className="text-xl font-bold mb-4">Contact Information</h5>
+            <div className="space-y-3 text-stone-700">
+              <p><span className="font-semibold">Phone:</span> +1 (000) 123-4567</p>
+              <p><span className="font-semibold">Email:</span> hello@stackandbite.com</p>
+              <p><span className="font-semibold">Address:</span> 123 Market Street, Your City</p>
+              <p><span className="font-semibold">Hours:</span> Mon–Sat, 9:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
